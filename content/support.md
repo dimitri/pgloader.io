@@ -16,16 +16,16 @@ Pick the level of funding your production use calls for. Open source, best effor
 | Tier | Best for | What you get | Price |
 |------|----------|--------------|-------|
 | **Community** | Evaluating, or non-critical use | Open source, best effort, through GitHub, like everyone else | €0 |
-| **Supporter** | You keep these tools maintained, and you are counted | Named in the quarterly letter (with your permission), and a non-binding vote on roadmap priorities. No triage target | €100/mo |
-| **Professional** | A production system depends on the tool | A written first assessment within 5 business days (target), ahead of the public queue. Reproducible fixes are scheduled for the next release | €800/mo |
-| **Sponsor** | Your roadmap depends on its roadmap | Everything in Professional, plus roadmap input and development time reserved for you each quarter | €2,000/mo |
+| **Supporter** | You keep these tools maintained, and you are counted | Named in the quarterly report (with your permission), and a non-binding vote on roadmap priorities. Your issues are handled with the public queue | €100/mo |
+| **Professional** | A production system depends on the tool | A written first assessment within 5 business days (target), ahead of the public queue. Reproducible fixes are scheduled into a release cycle, in the order received | €800/mo |
+| **Sponsor** | Your roadmap depends on its roadmap | Everything in Professional, plus roadmap input and time set aside in each cycle for what you need most | €2,000/mo |
 
 ## Fund a specific piece of work
 
 | Tier | Best for | What you get | Price |
 |------|----------|--------------|-------|
-| **Per-Release Sponsor** | Time-critical dependencies, one release at a time | Prioritized PRs and features, credited in the release notes. One sponsor per release | €10,000/release |
-| **Priority fix** | One urgent blocker, put first | Scheduled for the next release, with a written first assessment within 5 business days. No subscription required | €3,000/issue |
+| **Release Sponsor** | Time-critical dependencies, one release at a time | Prioritized PRs and features, credited in the release notes. One sponsor per release | €10,000/release |
+| **Priority fix** | One urgent blocker, put first | Put at the top of the funded queue and worked on first, scheduled for the next release if it can be reproduced. First assessment within 5 business days. No subscription required | €3,000/issue |
 
 <div class="decision-helper">
 If pgloader is used in production, start with <strong>Professional</strong>.<br>
@@ -73,7 +73,7 @@ pgloader uses incremental migration instead of big-bang risk. This approach enab
 Open source gives you freedom to use and modify the software. But production use depends on continued maintenance, which comes from the people who run the tools funding it together.
 
 **What happens without funding?**
-You get best-effort help through GitHub, with no triage target. Your issues wait in the public queue.
+You get best-effort help through GitHub. Your issues wait in the public queue.
 
 **What do I actually get?**
-It depends on the tier: a written first assessment within 5 business days (a target, not a guarantee) ahead of the public queue, fixes scheduled for a release, and roadmap input for higher tiers. Releases target a quarterly cadence; funding is what makes each cycle happen. Annual invoicing and purchase orders are available: start at the checkout and say so.
+It depends on the tier: a written first assessment within 5 business days (a target, not a guarantee) ahead of the public queue, fixes scheduled for a release, and roadmap input for higher tiers. Releases target a quarterly cadence; funding is what makes each cycle happen. Annual invoicing costs the same as monthly, and purchase orders are accepted: start at the checkout and say so.

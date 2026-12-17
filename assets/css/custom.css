@@ -1071,3 +1071,4 @@ a[target="_blank"]:not(.btn)::after {
   font-size: 0.85em;
   opacity: 0.6;
 }
+body.oss .section .tier-annual, .section .tier-annual { font: 400 12.5px 'Lato', sans-serif; color: var(--ink-soft, #4a3b53); margin: 2px 0 0; }
