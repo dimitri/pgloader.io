@@ -1044,11 +1044,20 @@ body.oss .section .tier-badge {
   font-weight: 600;
 }
 body.oss .section .tier-note { font-size: 13px; color: var(--ink-soft); margin-top: 20px; }
+body.oss .section .tier-group { font-size: 18px; margin: 32px 0 0; }
+body.oss .section .tier-group + .tier-cards { margin-top: 14px; }
+body.oss .section .tier-cards-4 { grid-template-columns: repeat(4, 1fr); }
+body.oss .section .tier-cards-2 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 1100px) {
+  body.oss .section .tier-cards-4 { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 900px) {
   body.oss .section .tier-cards { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 600px) {
-  body.oss .section .tier-cards { grid-template-columns: 1fr; }
+  body.oss .section .tier-cards,
+  body.oss .section .tier-cards-4,
+  body.oss .section .tier-cards-2 { grid-template-columns: 1fr; }
 }
 
 /* A visual hint that a link leaves the site — every external link on
@@ -1062,3 +1071,4 @@ a[target="_blank"]:not(.btn)::after {
   font-size: 0.85em;
   opacity: 0.6;
 }
+body.oss .section .tier-annual, .section .tier-annual { font: 400 12.5px 'Lato', sans-serif; color: var(--ink-soft, #4a3b53); margin: 2px 0 0; }
