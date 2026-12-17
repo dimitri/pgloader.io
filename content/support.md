@@ -4,35 +4,42 @@ type = "support"
 aliases = ["/licensing/", "/services/"]
 +++
 
-pgloader is open source, but running it in production is a migration project with real risk: delays, incompatibilities, and unexpected edge cases. This support offering gives you priority access, predictable maintenance, and direct influence to keep your migration and production systems under control.
+pgloader is open source, but running it in production is a migration project with real risk: delays, incompatibilities, and unexpected edge cases. Funding its maintenance gives you an earlier look at your issues, a say in the roadmap, and a tool that keeps being maintained, so your migration and production systems stay under control.
 
 > "A migration to PostgreSQL must be approached as a project, and some risks need to be handled properly."
 > "Chances are that the project will take more time than anticipated… it could even run over time and over budget."
 
-## Support Plans
+## Maintenance membership
 
-Pick the level of support your production requires.
+Pick the level of funding your production use calls for. Open source, best effort, at full focus: your membership pays the bills, so working days go to these tools. The code stays free to use at €0.
 
-| Plan | Best for | Outcome | Price |
-|------|----------|---------|-------|
-| **Evaluate** | Testing, non-critical | Best-effort support via GitHub | €0 |
-| **Production** | Live systems | Your issues are prioritized so migration and operations don't stall | €100/mo |
-| **Business Critical** | Delivery-sensitive workloads | Structured handling of fixes and releases aligned with your needs | €800/mo |
-| **Strategic** | Core dependency | Direct input on roadmap + reserved development capacity | €2k/mo |
+| Tier | Best for | What you get | Price |
+|------|----------|--------------|-------|
+| **Community** | Evaluating, or non-critical use | Open source, best effort, through GitHub, like everyone else | €0 |
+| **Supporter** | You keep these tools maintained, and you are counted | Named in the quarterly letter (with your permission), and a non-binding vote on roadmap priorities. No triage target | €100/mo |
+| **Professional** | A production system depends on the tool | A written first assessment within 5 business days (target), ahead of the public queue. Reproducible fixes are scheduled for the next release | €800/mo |
+| **Sponsor** | Your roadmap depends on its roadmap | Everything in Professional, plus roadmap input and development time reserved for you each quarter | €2,000/mo |
+
+## Fund a specific piece of work
+
+| Tier | Best for | What you get | Price |
+|------|----------|--------------|-------|
+| **Per-Release Sponsor** | Time-critical dependencies, one release at a time | Prioritized PRs and features, credited in the release notes. One sponsor per release | €10,000/release |
+| **Priority fix** | One urgent blocker, put first | Scheduled for the next release, with a written first assessment within 5 business days. No subscription required | €3,000/issue |
 
 <div class="decision-helper">
-If pgloader is used in production, start with <strong>Production</strong>.<br>
-If it's business-critical or blocking delivery, choose <strong>Business Critical</strong> or <strong>Strategic</strong>.
+If pgloader is used in production, start with <strong>Professional</strong>.<br>
+If your roadmap depends on it, choose <strong>Sponsor</strong>; for one urgent blocker, choose a <strong>Priority fix</strong>.
 </div>
 
 <div class="buttons">
-<a href="https://sales.theartofpostgresql.com/oss-sponsors/" class="btn btn-primary">Get Support</a>
-<a href="mailto:dim@tapoueh.org" class="btn btn-secondary">Contact for Strategic Plan</a>
+<a href="https://sales.theartofpostgresql.com/oss-sponsors/" class="btn btn-primary">Fund maintenance</a>
+<a href="mailto:dim@tapoueh.org" class="btn btn-secondary">Contact about the Sponsor tier</a>
 </div>
 
-[**Get Support →**](https://sales.theartofpostgresql.com/oss-sponsors/)
+[**Fund maintenance →**](https://sales.theartofpostgresql.com/oss-sponsors/)
 
-## Why pay for support?
+## Why fund maintenance?
 
 Migration is not just tooling. It involves:
 
@@ -41,7 +48,7 @@ Migration is not just tooling. It involves:
 - **Service migration** - maintaining uptime during switchover
 - **Opportunity cost** - delays impact delivery timelines
 
-Without support:
+Without funded maintenance:
 - Blockers delay CI/CD and release cycles
 - Compatibility issues accumulate
 - Migration timelines slip
@@ -62,11 +69,11 @@ pgloader uses incremental migration instead of big-bang risk. This approach enab
 
 ## FAQ
 
-**Why pay for OSS support?**
-Open source gives you freedom to use and modify the software. But production use requires maintenance and prioritization—something that comes from funded, accountable support.
+**Why fund open source maintenance?**
+Open source gives you freedom to use and modify the software. But production use depends on continued maintenance, which comes from the people who run the tools funding it together.
 
-**What happens without support?**
-You get best-effort support via GitHub—helpful, but with no guarantees on priority or timing. Your blockers wait in the public queue.
+**What happens without funding?**
+You get best-effort help through GitHub, with no triage target. Your issues wait in the public queue.
 
 **What do I actually get?**
-It depends on the tier, but generally: prioritization in the issue queue, regular maintenance releases, PostgreSQL compatibility updates, and roadmap access (for higher tiers).
+It depends on the tier: a written first assessment within 5 business days (a target, not a guarantee) ahead of the public queue, fixes scheduled for a release, and roadmap input for higher tiers. Releases target a quarterly cadence; funding is what makes each cycle happen. Annual invoicing and purchase orders are available: start at the checkout and say so.
