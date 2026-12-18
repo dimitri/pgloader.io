@@ -17,7 +17,7 @@ Pick the level of funding your production use calls for. Open source, best effor
 |------|----------|--------------|-------|
 | **Community** | Evaluating, or non-critical use | Open source, best effort, through GitHub, like everyone else | €0 |
 | **Supporter** | You keep these tools maintained, and you are counted | Named in the quarterly report (with your permission), and a non-binding vote on roadmap priorities. Your issues are handled with the public queue | €100/mo |
-| **Professional** | A production system depends on the tool | A written first assessment within 5 business days (target), ahead of the public queue. Reproducible fixes are scheduled into a release cycle, in the order received | €800/mo |
+| **Professional** | A production system depends on the tool | An earlier look at your issues: a written first assessment within 5 business days (target). Reproducible fixes are scheduled into a release cycle, in the order received | €800/mo |
 | **Sponsor** | Your roadmap depends on its roadmap | Everything in Professional, plus roadmap input and time set aside in each cycle for what you need most | €2,000/mo |
 
 ## Fund a specific piece of work
@@ -72,8 +72,8 @@ pgloader uses incremental migration instead of big-bang risk. This approach enab
 **Why fund open source maintenance?**
 Open source gives you freedom to use and modify the software. But production use depends on continued maintenance, which comes from the people who run the tools funding it together.
 
-**What happens without funding?**
-You get best-effort help through GitHub. Your issues wait in the public queue.
+**What if I don't fund it?**
+pgloader stays free and open source, and you keep getting best-effort help through GitHub, like everyone else. Funding adds an earlier look at your issues and a say in the roadmap.
 
 **What do I actually get?**
-It depends on the tier: a written first assessment within 5 business days (a target, not a guarantee) ahead of the public queue, fixes scheduled for a release, and roadmap input for higher tiers. Releases target a quarterly cadence; funding is what makes each cycle happen. Annual invoicing costs the same as monthly, and purchase orders are accepted: start at the checkout and say so.
+It depends on the tier: an earlier look at your issues, with a written first assessment within 5 business days (a target, not a guarantee), fixes scheduled for a release, and roadmap input for higher tiers. Releases target a quarterly cadence; funding is what makes each cycle happen. Annual invoicing costs the same as monthly, and purchase orders are accepted: start at the checkout and say so.
